@@ -3,7 +3,7 @@
 Hier findet man die wichtigsten Informationen zum Gebrauch der App:
 
 * Die Installation wird [hier](https://github.com/AlexRiedel/V-PlanMANOS/wiki/Installation) erklärt.
-* Und die wichtigsten Fragen werden in den FAQ beantwortet.
+* Und die wichtigsten Fragen werden in den [FAQ](https://github.com/AlexRiedel/V-PlanMANOS/wiki/FAQ) beantwortet.
 <br\>
 <br\>
 
