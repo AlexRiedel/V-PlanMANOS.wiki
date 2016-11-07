@@ -4,7 +4,8 @@
 2. Die Datei öffnen
 3. Installation aus unbekannter Quelle zulassen. Dafür unter Einstellungen/Sicherheit "Unbekannte Quellen" aktivieren.
 4. Auf "Installieren tippen"
-5. Aus Sicherheitsgründen Installation aus unbekannter Quelle wieder verbieten.
-6. Sich über die App aufregen, und diese sofort Deinstallieren
+5. Im Kreis springen und "Om-Ba-da-du-da-da" singen. Dabei in die Hände klatschen.
+6. Aus Sicherheitsgründen Installation aus unbekannter Quelle wieder verbieten.
+7. Sich über die App aufregen, und diese sofort Deinstallieren
 
-Schritt 6 ist optional.
+Schritt 7 ist optional.
