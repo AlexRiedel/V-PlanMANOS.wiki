@@ -2,10 +2,9 @@
 ### Welche Geräte werden unterstützt?
 Android Smartphones und -tablets ab Version 4.2, iOS-Geräte werden nicht unterstützt.
 ### Ist die App im PlayStore verfügbar?
-Nein.
-### Warum nicht?
-Weil Google da noch was an der Veröffentlichung rumtüftelt. Vielleicht ist die App morgen dann verfügbar.
-### Wie installiere ich die App dann?
+Ja. [hier entlang](https://play.google.com/store/apps/details?id=de.alex_riedel.v_planmanos) bitte!
+
+### Wie installiere ich die App wenn ich den PlayStore nicht mag?
 Steht alles [hier](https://github.com/AlexRiedel/V-PlanMANOS/wiki/Installation).
 ### Was passiert wenn ich auf "Service starten" tippe?
 Ein Service wird gestartet.
