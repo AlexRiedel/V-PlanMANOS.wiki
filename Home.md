@@ -2,7 +2,8 @@
 
 Hier findet man die wichtigsten Informationen zum Gebrauch der App:
 
-* Die Installation wird [hier](https://github.com/AlexRiedel/V-PlanMANOS/wiki/Installation) erklärt.
+* Für Android einfach aus dem PlayStore [herunterladen](https://play.google.com/store/apps/details?id=de.alex_riedel.v_planmanos). iOS-Nutzer haben Pech. 
+* Die Installation ohne PlayStore wird [hier](https://github.com/AlexRiedel/V-PlanMANOS/wiki/Installation) erklärt.
 * Und die wichtigsten Fragen werden in den [FAQ](https://github.com/AlexRiedel/V-PlanMANOS/wiki/FAQ) beantwortet.
 
 
