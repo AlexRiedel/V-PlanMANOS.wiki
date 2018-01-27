@@ -4,7 +4,7 @@ Android Smartphones und -tablets ab Version 4.2, iOS-Geräte werden nicht unters
 ### Ist die App im PlayStore verfügbar?
 Nein.
 ### Warum nicht?
-Zu kompliziert. Aber vielleicht lasse ich mich irgendwann dazu überreden.
+Weil Google da noch was an der Veröffentlichung rumtüftelt. Vielleicht ist die App morgen dann verfügbar.
 ### Wie installiere ich die App dann?
 Steht alles [hier](https://github.com/AlexRiedel/V-PlanMANOS/wiki/Installation).
 ### Was passiert wenn ich auf "Service starten" tippe?
